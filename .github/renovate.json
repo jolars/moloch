@@ -1,24 +1,17 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended", "schedule:weekly"],
-  "ignorePresets": [":semanticPrefixFixDepsChoreOthers"],
   "enabledManagers": ["github-actions"],
   "includePaths": [".github/**"],
-  "platformAutomerge": false,
+  "platformAutomerge": true,
   "automergeType": "pr",
   "automergeStrategy": "squash",
-  "rebaseWhen": "automerging",
-  "prConcurrentLimit": 3,
+  "rebaseWhen": "conflicted",
   "semanticCommits": "enabled",
-  "semanticCommitType": "chore",
   "vulnerabilityAlerts": {
-    "enabled": false
+    "enabled": true
   },
   "packageRules": [
-    {
-      "matchManagers": ["github-actions"],
-      "semanticCommitType": "ci"
-    },
     {
       "matchUpdateTypes": ["major", "minor", "patch"],
       "automerge": true,
