@@ -6,7 +6,6 @@
   "platformAutomerge": true,
   "automergeType": "pr",
   "automergeStrategy": "squash",
-  "rebaseWhen": "conflicted",
   "semanticCommits": "enabled",
   "vulnerabilityAlerts": {
     "enabled": true
