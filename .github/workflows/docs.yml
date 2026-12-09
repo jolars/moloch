@@ -198,7 +198,7 @@ jobs:
 
       - name: Submit sitemap to IndexNow
         if: ${{ startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && github.event.inputs.publish_as == 'latest') }}
-        uses: bojieyang/indexnow-action@v2
+        uses: bojieyang/indexnow-action@v3
         with:
           sitemap-location: https://moloch.ink/sitemap.xml
           key: b6676524932b4f4a941b4a5a00d96549
