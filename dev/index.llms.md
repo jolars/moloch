@@ -12,7 +12,7 @@ Matthias Vogelgesang
 
 Published
 
-9 December 2026
+12 December 2026
 
 > **NOTE:**
 >
