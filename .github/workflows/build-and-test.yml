@@ -19,7 +19,7 @@ jobs:
       - name: Test Markdown negotiation Worker
         run: node --test workers/markdown-negotiation.test.mjs
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
