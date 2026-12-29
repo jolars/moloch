@@ -19,16 +19,7 @@ jobs:
       - name: Test Markdown negotiation Worker
         run: node --test workers/markdown-negotiation.test.mjs
 
-      - uses: cachix/install-nix-action@v32
-        with:
-          github_access_token: ${{ secrets.GITHUB_TOKEN }}
-
-      - uses: cachix/cachix-action@v18
-        with:
-          name: devenv
-
-      - name: Install devenv.sh
-        run: nix profile install nixpkgs#devenv
+      - uses: jolars/setup-devenv@v1
 
       # Scoped to the ltx-talk config for now. The theme tracks an
       # experimental class, so it is the part most likely to break; the Beamer
